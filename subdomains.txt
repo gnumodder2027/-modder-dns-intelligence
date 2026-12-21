@@ -1,0 +1,17 @@
+# Candidate labels only. Edit this file for domains you are authorized to assess.
+www
+mail
+webmail
+portal
+api
+app
+vpn
+remote
+intranet
+extranet
+support
+helpdesk
+servicedesk
+dev
+staging
+test
